@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "credit-file-v1",
+  "fileId": "CF-0065-001",
+  "subjectRef": "SUBJ-0065-A",
+  "currency": "USD",
+  "periods": [
+    {
+      "period": "FY2021",
+      "endDate": "2021-12-31",
+      "months": 12,
+      "basis": "audited",
+      "revision": 1,
+      "evidenceIds": ["EV-2021"],
+      "revenue": 10000,
+      "ebit": 1200,
+      "depreciationAmortization": 400,
+      "interestExpense": 200,
+      "netIncome": 700,
+      "cash": 800,
+      "receivables": 1200,
+      "inventory": 1000,
+      "currentAssets": 3000,
+      "totalAssets": 10000,
+      "currentLiabilities": 1500,
+      "shortTermDebt": 500,
+      "longTermDebt": 2500,
+      "totalLiabilities": 5000,
+      "equity": 5000,
+      "operatingCashFlow": 1500,
+      "debtServiceDue": 800
+    },
+    {
+      "period": "FY2022",
+      "endDate": "2022-12-31",
+      "months": 12,
+      "basis": "audited",
+      "revision": 1,
+      "evidenceIds": ["EV-2022"],
+      "revenue": 10500,
+      "ebit": 1100,
+      "depreciationAmortization": 400,
+      "interestExpense": 250,
+      "netIncome": 525,
+      "cash": 600,
+      "receivables": 1300,
+      "inventory": 1200,
+      "currentAssets": 3100,
+      "totalAssets": 10500,
+      "currentLiabilities": 1900,
+      "shortTermDebt": 700,
+      "longTermDebt": 3300,
+      "totalLiabilities": 6000,
+      "equity": 4500,
+      "operatingCashFlow": 1400,
+      "debtServiceDue": 900
+    },
+    {
+      "period": "FY2023",
+      "endDate": "2023-12-31",
+      "months": 12,
+      "basis": "audited",
+      "revision": 1,
+      "evidenceIds": ["EV-2023"],
+      "revenue": 9450,
+      "ebit": 900,
+      "depreciationAmortization": 300,
+      "interestExpense": 360,
+      "netIncome": 378,
+      "cash": 450,
+      "receivables": 1300,
+      "inventory": 1000,
+      "currentAssets": 2750,
+      "totalAssets": 11200,
+      "currentLiabilities": 2500,
+      "shortTermDebt": 900,
+      "longTermDebt": 3870,
+      "totalLiabilities": 7200,
+      "equity": 4000,
+      "operatingCashFlow": 1400,
+      "debtServiceDue": 1000
+    }
+  ],
+  "liabilities": [
+    {
+      "id": "L-1",
+      "kind": "term_loan",
+      "lender": "Regional Bank A",
+      "outstanding": 3870,
+      "annualDebtService": 600,
+      "maturityDate": "2028-12-31",
+      "secured": true,
+      "evidenceIds": ["EV-LIAB-1"]
+    },
+    {
+      "id": "L-2",
+      "kind": "revolving_facility",
+      "lender": "Regional Bank B",
+      "outstanding": 900,
+      "annualDebtService": 400,
+      "maturityDate": "2025-06-30",
+      "secured": false,
+      "evidenceIds": ["EV-LIAB-2"]
+    }
+  ],
+  "income": [
+    {
+      "id": "INC-1",
+      "description": "Core operating cash distribution",
+      "annualAmount": 2500,
+      "recurring": true,
+      "evidenceIds": ["EV-INC-1"]
+    },
+    {
+      "id": "INC-2",
+      "description": "Contracted equipment lease income",
+      "annualAmount": 500,
+      "recurring": true,
+      "evidenceIds": ["EV-INC-2"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-2021",
+      "kind": "financial_statement",
+      "description": "Audited annual financial statements FY2021",
+      "period": "FY2021",
+      "source": "external_auditor",
+      "receivedAt": "2022-04-15",
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+    },
+    {
+      "id": "EV-2022",
+      "kind": "financial_statement",
+      "description": "Audited annual financial statements FY2022",
+      "period": "FY2022",
+      "source": "external_auditor",
+      "receivedAt": "2023-04-12",
+      "sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+    },
+    {
+      "id": "EV-2023",
+      "kind": "financial_statement",
+      "description": "Audited annual financial statements FY2023",
+      "period": "FY2023",
+      "source": "external_auditor",
+      "receivedAt": "2024-04-10",
+      "sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+    },
+    {
+      "id": "EV-LIAB-1",
+      "kind": "debt_schedule",
+      "description": "Senior term loan amortization schedule",
+      "period": "FY2023",
+      "source": "lender_confirmation",
+      "receivedAt": "2024-05-01"
+    },
+    {
+      "id": "EV-LIAB-2",
+      "kind": "debt_schedule",
+      "description": "Revolving credit facility confirmation",
+      "period": "FY2023",
+      "source": "lender_confirmation",
+      "receivedAt": "2024-05-02"
+    },
+    {
+      "id": "EV-INC-1",
+      "kind": "income_verification",
+      "description": "Board-certified annual distribution schedule",
+      "period": "FY2023",
+      "source": "applicant_cfo",
+      "receivedAt": "2024-05-05"
+    },
+    {
+      "id": "EV-INC-2",
+      "kind": "lease_agreement",
+      "description": "Executed multi-year equipment lease summary",
+      "period": "FY2023",
+      "source": "legal_archive",
+      "receivedAt": "2024-05-06"
+    }
+  ]
+}

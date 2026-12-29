@@ -1,0 +1,24 @@
+{
+  "reviewers": [
+    {
+      "id": "analyst-01",
+      "authority": "analyst",
+      "active": true
+    },
+    {
+      "id": "officer-01",
+      "authority": "credit_officer",
+      "active": true
+    },
+    {
+      "id": "committee-01",
+      "authority": "credit_committee",
+      "active": true
+    },
+    {
+      "id": "officer-inactive",
+      "authority": "credit_officer",
+      "active": false
+    }
+  ]
+}
