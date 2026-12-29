@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "credit-file-v1",
+  "fileId": "CF-UNK-001",
+  "subjectRef": "SUBJ-UNK-01",
+  "currency": "USD",
+  "unexpectedField": "should-fail-strict-decoding",
+  "periods": [
+    {
+      "period": "FY2024",
+      "endDate": "2024-12-31",
+      "months": 12,
+      "basis": "audited",
+      "revision": 1,
+      "evidenceIds": [],
+      "revenue": 1000000
+    }
+  ],
+  "liabilities": [],
+  "income": [],
+  "evidence": []
+}

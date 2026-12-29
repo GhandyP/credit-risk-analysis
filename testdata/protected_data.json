@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "credit-file-v1",
+  "fileId": "CF-PROT-001",
+  "subjectRef": "SUBJ-PROT-01",
+  "currency": "USD",
+  "periods": [
+    {
+      "period": "FY2024",
+      "endDate": "2024-12-31",
+      "months": 12,
+      "basis": "audited",
+      "revision": 1,
+      "evidenceIds": ["EV-2024-001"],
+      "revenue": 1200000,
+      "totalAssets": 950000,
+      "totalLiabilities": 400000,
+      "equity": 550000
+    }
+  ],
+  "liabilities": [],
+  "income": [],
+  "evidence": [
+    {
+      "id": "EV-2024-001",
+      "kind": "financial_statement",
+      "description": "Audited pack forwarded by jane.doe@example.com, callback +1 (555) 010-9999",
+      "period": "FY2024",
+      "source": "external_auditor",
+      "receivedAt": "2025-02-15",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
