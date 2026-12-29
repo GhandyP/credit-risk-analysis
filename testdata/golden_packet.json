@@ -1,0 +1,148 @@
+{
+  "review": {
+    "fileId": "CF-EXPORT-01",
+    "subjectRef": "SUBJ-EXPORT-A",
+    "currency": "USD",
+    "asOf": "2024-06-30",
+    "version": "credit-review-v1",
+    "policyVersion": "credit-policy-v1",
+    "schemaVersion": "credit-file-v1",
+    "reviewRequired": true,
+    "ratios": [
+      {
+        "id": "current_ratio@FY2023",
+        "code": "current_ratio",
+        "name": "Current ratio",
+        "period": "FY2023",
+        "formula": "currentAssets / currentLiabilities",
+        "unit": "x",
+        "status": "computed",
+        "value": 1.35,
+        "unusual": false,
+        "inputs": [
+          {
+            "field": "currentAssets",
+            "period": "FY2023",
+            "value": 270,
+            "evidenceIds": [
+              "EV-2023"
+            ]
+          },
+          {
+            "field": "currentLiabilities",
+            "period": "FY2023",
+            "value": 200,
+            "evidenceIds": [
+              "EV-2023"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dscr@FY2023",
+        "code": "dscr",
+        "name": "Debt service coverage ratio",
+        "period": "FY2023",
+        "formula": "operatingCashFlow / debtServiceDue",
+        "unit": "x",
+        "status": "unknown",
+        "value": null,
+        "unknownReason": "missing_input",
+        "unusual": false,
+        "inputs": []
+      }
+    ],
+    "risks": [
+      {
+        "id": "R1",
+        "code": "weak_liquidity",
+        "severity": "watch",
+        "period": "FY2023",
+        "summary": "Current ratio 1.3500 is below the watch threshold 1.5000 under credit-policy-v1.",
+        "ratioIds": [
+          "current_ratio@FY2023"
+        ],
+        "evidenceIds": [
+          "EV-2023"
+        ],
+        "gapIds": [],
+        "unknown": false
+      }
+    ],
+    "gaps": [
+      {
+        "id": "G1",
+        "code": "missing_input",
+        "period": "FY2023",
+        "field": "debtServiceDue",
+        "blocking": true,
+        "description": "Missing debtServiceDue for FY2023."
+      }
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "gapId": "G1",
+        "text": "Provide debt service due for FY2023."
+      }
+    ],
+    "warnings": [
+      {
+        "code": "unaudited_statement",
+        "period": "FY2023",
+        "message": "Statement FY2023 is management-prepared."
+      }
+    ],
+    "restatements": [
+      {
+        "period": "FY2022",
+        "fromRevision": 1,
+        "toRevision": 2,
+        "changes": [
+          {
+            "field": "revenue",
+            "old": 1000,
+            "new": 900,
+            "deltaPct": -0.1
+          }
+        ],
+        "material": true,
+        "explained": true
+      }
+    ],
+    "conclusion": {
+      "status": "incomplete",
+      "blockingGapIds": [
+        "G1"
+      ],
+      "statement": "Evidence is incomplete: 1 blocking gap(s) prevent a definitive conclusion. This tool makes no credit decision."
+    }
+  },
+  "narrative": {
+    "summary": "Liquidity sits on watch and debt service due is missing.",
+    "ratioNotes": [
+      {
+        "id": "current_ratio@FY2023",
+        "text": "Current ratio is 1.35x."
+      }
+    ],
+    "riskNotes": [
+      {
+        "id": "R1",
+        "text": "Short-term buffer is modest."
+      }
+    ],
+    "gapNotes": [
+      {
+        "id": "G1",
+        "text": "Debt service schedule is required."
+      }
+    ],
+    "uncertainty": "Missing FY2023 debt service prevents full coverage assessment.",
+    "proposedQuestions": [
+      "Share the FY2023 amortization schedule."
+    ]
+  },
+  "reviewHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "notice": "Human review required. This packet is evidence for a qualified reviewer, not a credit decision."
+}
