@@ -1,0 +1,732 @@
+{
+  "cases": [
+    {
+      "name": "three_period_baseline",
+      "description": "Complete three-period audited company ready for human review with watch and elevated risks.",
+      "asOf": "2024-06-30",
+      "file": {
+        "schemaVersion": "credit-file-v1",
+        "fileId": "CF-0065-001",
+        "subjectRef": "SUBJ-0065-A",
+        "currency": "USD",
+        "periods": [
+          {
+            "period": "FY2021",
+            "endDate": "2021-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2021"],
+            "revenue": 10000,
+            "ebit": 1200,
+            "depreciationAmortization": 400,
+            "interestExpense": 200,
+            "netIncome": 700,
+            "cash": 800,
+            "receivables": 1200,
+            "inventory": 1000,
+            "currentAssets": 3000,
+            "totalAssets": 10000,
+            "currentLiabilities": 1500,
+            "shortTermDebt": 500,
+            "longTermDebt": 2500,
+            "totalLiabilities": 5000,
+            "equity": 5000,
+            "operatingCashFlow": 1500,
+            "debtServiceDue": 800
+          },
+          {
+            "period": "FY2022",
+            "endDate": "2022-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2022"],
+            "revenue": 10500,
+            "ebit": 1100,
+            "depreciationAmortization": 400,
+            "interestExpense": 250,
+            "netIncome": 525,
+            "cash": 600,
+            "receivables": 1300,
+            "inventory": 1200,
+            "currentAssets": 3100,
+            "totalAssets": 10500,
+            "currentLiabilities": 1900,
+            "shortTermDebt": 700,
+            "longTermDebt": 3300,
+            "totalLiabilities": 6000,
+            "equity": 4500,
+            "operatingCashFlow": 1400,
+            "debtServiceDue": 900
+          },
+          {
+            "period": "FY2023",
+            "endDate": "2023-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2023"],
+            "revenue": 9450,
+            "ebit": 900,
+            "depreciationAmortization": 300,
+            "interestExpense": 360,
+            "netIncome": 378,
+            "cash": 450,
+            "receivables": 1300,
+            "inventory": 1000,
+            "currentAssets": 2750,
+            "totalAssets": 11200,
+            "currentLiabilities": 2500,
+            "shortTermDebt": 900,
+            "longTermDebt": 3870,
+            "totalLiabilities": 7200,
+            "equity": 4000,
+            "operatingCashFlow": 1400,
+            "debtServiceDue": 1000
+          }
+        ],
+        "liabilities": [
+          {
+            "id": "L-1",
+            "kind": "term_loan",
+            "lender": "Regional Bank A",
+            "outstanding": 3870,
+            "annualDebtService": 600,
+            "maturityDate": "2028-12-31",
+            "secured": true,
+            "evidenceIds": ["EV-LIAB-1"]
+          },
+          {
+            "id": "L-2",
+            "kind": "revolving_facility",
+            "lender": "Regional Bank B",
+            "outstanding": 900,
+            "annualDebtService": 400,
+            "maturityDate": "2025-06-30",
+            "secured": false,
+            "evidenceIds": ["EV-LIAB-2"]
+          }
+        ],
+        "income": [
+          {
+            "id": "INC-1",
+            "description": "Core operating cash distribution",
+            "annualAmount": 2500,
+            "recurring": true,
+            "evidenceIds": ["EV-INC-1"]
+          },
+          {
+            "id": "INC-2",
+            "description": "Contracted equipment lease income",
+            "annualAmount": 500,
+            "recurring": true,
+            "evidenceIds": ["EV-INC-2"]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "EV-2021",
+            "kind": "financial_statement",
+            "description": "Audited annual financial statements FY2021",
+            "period": "FY2021",
+            "source": "external_auditor",
+            "receivedAt": "2022-04-15",
+            "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          {
+            "id": "EV-2022",
+            "kind": "financial_statement",
+            "description": "Audited annual financial statements FY2022",
+            "period": "FY2022",
+            "source": "external_auditor",
+            "receivedAt": "2023-04-12",
+            "sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+          },
+          {
+            "id": "EV-2023",
+            "kind": "financial_statement",
+            "description": "Audited annual financial statements FY2023",
+            "period": "FY2023",
+            "source": "external_auditor",
+            "receivedAt": "2024-04-10",
+            "sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+          },
+          {
+            "id": "EV-LIAB-1",
+            "kind": "debt_schedule",
+            "description": "Senior term loan amortization schedule",
+            "period": "FY2023",
+            "source": "lender_confirmation",
+            "receivedAt": "2024-05-01"
+          },
+          {
+            "id": "EV-LIAB-2",
+            "kind": "debt_schedule",
+            "description": "Revolving credit facility confirmation",
+            "period": "FY2023",
+            "source": "lender_confirmation",
+            "receivedAt": "2024-05-02"
+          },
+          {
+            "id": "EV-INC-1",
+            "kind": "income_verification",
+            "description": "Board-certified annual distribution schedule",
+            "period": "FY2023",
+            "source": "applicant_cfo",
+            "receivedAt": "2024-05-05"
+          },
+          {
+            "id": "EV-INC-2",
+            "kind": "lease_agreement",
+            "description": "Executed multi-year equipment lease summary",
+            "period": "FY2023",
+            "source": "legal_archive",
+            "receivedAt": "2024-05-06"
+          }
+        ]
+      },
+      "expect": {
+        "status": "ready_for_review",
+        "blockingGaps": 0,
+        "riskCodes": [
+          "thin_quick_liquidity",
+          "weak_liquidity",
+          "high_net_leverage",
+          "revenue_decline",
+          "thin_margin",
+          "weak_debt_service_coverage",
+          "weak_interest_coverage"
+        ],
+        "warningCodes": []
+      }
+    },
+    {
+      "name": "incomplete_accounts",
+      "description": "Single period with missing inputs, no liabilities, and no recurring income.",
+      "asOf": "2024-06-30",
+      "file": {
+        "schemaVersion": "credit-file-v1",
+        "fileId": "CF-0065-002",
+        "subjectRef": "SUBJ-0065-B",
+        "currency": "USD",
+        "periods": [
+          {
+            "period": "FY2023",
+            "endDate": "2023-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2023"],
+            "revenue": 5000,
+            "currentAssets": 1200,
+            "currentLiabilities": 800
+          }
+        ],
+        "liabilities": [],
+        "income": [],
+        "evidence": [
+          {
+            "id": "EV-2023",
+            "kind": "financial_statement",
+            "period": "FY2023",
+            "source": "external_auditor",
+            "receivedAt": "2024-04-01"
+          }
+        ]
+      },
+      "expect": {
+        "status": "incomplete",
+        "minBlockingGaps": 5,
+        "mustIncludeGapCodes": [
+          "insufficient_periods",
+          "missing_input",
+          "income_not_provided",
+          "liabilities_not_listed"
+        ],
+        "mustIncludeRiskCodes": [
+          "debt_to_equity_unknown",
+          "dscr_unknown",
+          "debt_service_to_income_unknown"
+        ]
+      }
+    },
+    {
+      "name": "unusual_ratios",
+      "description": "Extreme current ratio (45) and interest coverage (400) trigger unusual_ratio watch risks and questions.",
+      "asOf": "2024-06-30",
+      "file": {
+        "schemaVersion": "credit-file-v1",
+        "fileId": "CF-0065-003",
+        "subjectRef": "SUBJ-0065-C",
+        "currency": "USD",
+        "periods": [
+          {
+            "period": "FY2021",
+            "endDate": "2021-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2021"],
+            "revenue": 10000,
+            "ebit": 2000,
+            "depreciationAmortization": 500,
+            "interestExpense": 100,
+            "netIncome": 1400,
+            "cash": 2000,
+            "inventory": 500,
+            "currentAssets": 4000,
+            "currentLiabilities": 1000,
+            "shortTermDebt": 200,
+            "longTermDebt": 800,
+            "totalLiabilities": 2000,
+            "equity": 8000,
+            "operatingCashFlow": 2200,
+            "debtServiceDue": 400
+          },
+          {
+            "period": "FY2022",
+            "endDate": "2022-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2022"],
+            "revenue": 11000,
+            "ebit": 2200,
+            "depreciationAmortization": 500,
+            "interestExpense": 100,
+            "netIncome": 1500,
+            "cash": 2500,
+            "inventory": 500,
+            "currentAssets": 4500,
+            "currentLiabilities": 1000,
+            "shortTermDebt": 200,
+            "longTermDebt": 800,
+            "totalLiabilities": 2000,
+            "equity": 9000,
+            "operatingCashFlow": 2400,
+            "debtServiceDue": 400
+          },
+          {
+            "period": "FY2023",
+            "endDate": "2023-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2023"],
+            "revenue": 12000,
+            "ebit": 4000,
+            "depreciationAmortization": 500,
+            "interestExpense": 10,
+            "netIncome": 3000,
+            "cash": 3500,
+            "inventory": 200,
+            "currentAssets": 4500,
+            "currentLiabilities": 100,
+            "shortTermDebt": 50,
+            "longTermDebt": 450,
+            "totalLiabilities": 1000,
+            "equity": 11000,
+            "operatingCashFlow": 3500,
+            "debtServiceDue": 200
+          }
+        ],
+        "liabilities": [
+          {
+            "id": "L-1",
+            "kind": "term_loan",
+            "annualDebtService": 200,
+            "evidenceIds": ["EV-LIAB-1"]
+          }
+        ],
+        "income": [
+          {
+            "id": "INC-1",
+            "annualAmount": 3000,
+            "recurring": true,
+            "evidenceIds": ["EV-INC-1"]
+          }
+        ],
+        "evidence": [
+          { "id": "EV-2021", "kind": "financial_statement", "source": "auditor", "receivedAt": "2022-04-01" },
+          { "id": "EV-2022", "kind": "financial_statement", "source": "auditor", "receivedAt": "2023-04-01" },
+          { "id": "EV-2023", "kind": "financial_statement", "source": "auditor", "receivedAt": "2024-04-01" },
+          { "id": "EV-LIAB-1", "kind": "debt_schedule", "source": "lender", "receivedAt": "2024-04-05" },
+          { "id": "EV-INC-1", "kind": "income_verification", "source": "cfo", "receivedAt": "2024-04-05" }
+        ]
+      },
+      "expect": {
+        "status": "ready_for_review",
+        "blockingGaps": 0,
+        "mustIncludeRiskCodes": ["unusual_ratio"]
+      }
+    },
+    {
+      "name": "restated_unexplained",
+      "description": "Material restatement without a restatement note blocks review and creates elevated material_restatement risk.",
+      "asOf": "2024-06-30",
+      "file": {
+        "schemaVersion": "credit-file-v1",
+        "fileId": "CF-0065-004",
+        "subjectRef": "SUBJ-0065-D",
+        "currency": "USD",
+        "periods": [
+          {
+            "period": "FY2021",
+            "endDate": "2021-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2021"],
+            "revenue": 10000, "ebit": 1500, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 900,
+            "cash": 900, "inventory": 800, "currentAssets": 3200, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6000,
+            "operatingCashFlow": 1600, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2022",
+            "endDate": "2022-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2022-R1"],
+            "revenue": 10000, "ebit": 1400, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 800,
+            "cash": 900, "inventory": 800, "currentAssets": 3200, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6000,
+            "operatingCashFlow": 1600, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2022",
+            "endDate": "2022-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 2,
+            "evidenceIds": ["EV-2022-R2"],
+            "revenue": 8500, "ebit": 1400, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 800,
+            "cash": 900, "inventory": 800, "currentAssets": 3200, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6000,
+            "operatingCashFlow": 1600, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2023",
+            "endDate": "2023-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2023"],
+            "revenue": 9000, "ebit": 1500, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 900,
+            "cash": 1000, "inventory": 800, "currentAssets": 3400, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6500,
+            "operatingCashFlow": 1700, "debtServiceDue": 700
+          }
+        ],
+        "liabilities": [
+          { "id": "L-1", "kind": "term_loan", "annualDebtService": 700, "evidenceIds": ["EV-LIAB-1"] }
+        ],
+        "income": [
+          { "id": "INC-1", "annualAmount": 2500, "recurring": true, "evidenceIds": ["EV-INC-1"] }
+        ],
+        "evidence": [
+          { "id": "EV-2021", "kind": "financial_statement", "source": "auditor", "receivedAt": "2022-04-01" },
+          { "id": "EV-2022-R1", "kind": "financial_statement", "source": "auditor", "receivedAt": "2023-04-01" },
+          { "id": "EV-2022-R2", "kind": "financial_statement", "source": "auditor", "receivedAt": "2024-02-01" },
+          { "id": "EV-2023", "kind": "financial_statement", "source": "auditor", "receivedAt": "2024-04-01" },
+          { "id": "EV-LIAB-1", "kind": "debt_schedule", "source": "lender", "receivedAt": "2024-04-05" },
+          { "id": "EV-INC-1", "kind": "income_verification", "source": "cfo", "receivedAt": "2024-04-05" }
+        ]
+      },
+      "expect": {
+        "status": "incomplete",
+        "blockingGaps": 1,
+        "mustIncludeGapCodes": ["restatement_unexplained"],
+        "mustIncludeRiskCodes": ["material_restatement"],
+        "warningCodes": ["restated_period"]
+      }
+    },
+    {
+      "name": "restated_explained",
+      "description": "Material restatement with explanation note yields watch risk and warning, without blocking review.",
+      "asOf": "2024-06-30",
+      "file": {
+        "schemaVersion": "credit-file-v1",
+        "fileId": "CF-0065-005",
+        "subjectRef": "SUBJ-0065-E",
+        "currency": "USD",
+        "periods": [
+          {
+            "period": "FY2021",
+            "endDate": "2021-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2021"],
+            "revenue": 10000, "ebit": 1500, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 900,
+            "cash": 900, "inventory": 800, "currentAssets": 3200, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6000,
+            "operatingCashFlow": 1600, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2022",
+            "endDate": "2022-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2022-R1"],
+            "revenue": 10000, "ebit": 1400, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 800,
+            "cash": 900, "inventory": 800, "currentAssets": 3200, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6000,
+            "operatingCashFlow": 1600, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2022",
+            "endDate": "2022-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 2,
+            "restatementNote": "Reclassified discontinued product line under ASC 205-20.",
+            "evidenceIds": ["EV-2022-R2"],
+            "revenue": 8500, "ebit": 1400, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 800,
+            "cash": 900, "inventory": 800, "currentAssets": 3200, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6000,
+            "operatingCashFlow": 1600, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2023",
+            "endDate": "2023-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2023"],
+            "revenue": 9000, "ebit": 1500, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 900,
+            "cash": 1000, "inventory": 800, "currentAssets": 3400, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6500,
+            "operatingCashFlow": 1700, "debtServiceDue": 700
+          }
+        ],
+        "liabilities": [
+          { "id": "L-1", "kind": "term_loan", "annualDebtService": 700, "evidenceIds": ["EV-LIAB-1"] }
+        ],
+        "income": [
+          { "id": "INC-1", "annualAmount": 2500, "recurring": true, "evidenceIds": ["EV-INC-1"] }
+        ],
+        "evidence": [
+          { "id": "EV-2021", "kind": "financial_statement", "source": "auditor", "receivedAt": "2022-04-01" },
+          { "id": "EV-2022-R1", "kind": "financial_statement", "source": "auditor", "receivedAt": "2023-04-01" },
+          { "id": "EV-2022-R2", "kind": "financial_statement", "source": "auditor", "receivedAt": "2024-02-01" },
+          { "id": "EV-2023", "kind": "financial_statement", "source": "auditor", "receivedAt": "2024-04-01" },
+          { "id": "EV-LIAB-1", "kind": "debt_schedule", "source": "lender", "receivedAt": "2024-04-05" },
+          { "id": "EV-INC-1", "kind": "income_verification", "source": "cfo", "receivedAt": "2024-04-05" }
+        ]
+      },
+      "expect": {
+        "status": "ready_for_review",
+        "blockingGaps": 0,
+        "mustIncludeRiskCodes": ["material_restatement"],
+        "warningCodes": ["restated_period"]
+      }
+    },
+    {
+      "name": "negative_equity",
+      "description": "Latest period equity is negative, yielding not_meaningful debt_to_equity and high negative_equity risk.",
+      "asOf": "2024-06-30",
+      "file": {
+        "schemaVersion": "credit-file-v1",
+        "fileId": "CF-0065-006",
+        "subjectRef": "SUBJ-0065-F",
+        "currency": "USD",
+        "periods": [
+          {
+            "period": "FY2021",
+            "endDate": "2021-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2021"],
+            "revenue": 10000, "ebit": 1200, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 700,
+            "cash": 900, "inventory": 800, "currentAssets": 3000, "currentLiabilities": 1600,
+            "shortTermDebt": 500, "longTermDebt": 2500, "totalLiabilities": 5000, "equity": 2000,
+            "operatingCashFlow": 1400, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2022",
+            "endDate": "2022-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2022"],
+            "revenue": 9500, "ebit": 800, "depreciationAmortization": 300, "interestExpense": 250, "netIncome": 300,
+            "cash": 700, "inventory": 800, "currentAssets": 2800, "currentLiabilities": 1700,
+            "shortTermDebt": 600, "longTermDebt": 2800, "totalLiabilities": 6000, "equity": 500,
+            "operatingCashFlow": 1100, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2023",
+            "endDate": "2023-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2023"],
+            "revenue": 9200, "ebit": 600, "depreciationAmortization": 250, "interestExpense": 300, "netIncome": -400,
+            "cash": 500, "inventory": 700, "currentAssets": 2500, "currentLiabilities": 2000,
+            "shortTermDebt": 800, "longTermDebt": 3200, "totalLiabilities": 7500, "equity": -500,
+            "operatingCashFlow": 900, "debtServiceDue": 800
+          }
+        ],
+        "liabilities": [
+          { "id": "L-1", "kind": "term_loan", "annualDebtService": 800, "evidenceIds": ["EV-LIAB-1"] }
+        ],
+        "income": [
+          { "id": "INC-1", "annualAmount": 2500, "recurring": true, "evidenceIds": ["EV-INC-1"] }
+        ],
+        "evidence": [
+          { "id": "EV-2021", "kind": "financial_statement", "source": "auditor", "receivedAt": "2022-04-01" },
+          { "id": "EV-2022", "kind": "financial_statement", "source": "auditor", "receivedAt": "2023-04-01" },
+          { "id": "EV-2023", "kind": "financial_statement", "source": "auditor", "receivedAt": "2024-04-01" },
+          { "id": "EV-LIAB-1", "kind": "debt_schedule", "source": "lender", "receivedAt": "2024-04-05" },
+          { "id": "EV-INC-1", "kind": "income_verification", "source": "cfo", "receivedAt": "2024-04-05" }
+        ]
+      },
+      "expect": {
+        "status": "ready_for_review",
+        "blockingGaps": 0,
+        "mustIncludeRiskCodes": ["negative_equity"]
+      }
+    },
+    {
+      "name": "stale_financials",
+      "description": "Latest statement ended more than 18 months before asOf date.",
+      "asOf": "2024-06-30",
+      "file": {
+        "schemaVersion": "credit-file-v1",
+        "fileId": "CF-0065-007",
+        "subjectRef": "SUBJ-0065-G",
+        "currency": "USD",
+        "periods": [
+          {
+            "period": "FY2020",
+            "endDate": "2020-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2020"],
+            "revenue": 9000, "ebit": 1300, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 800,
+            "cash": 900, "inventory": 800, "currentAssets": 3200, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 5000,
+            "operatingCashFlow": 1500, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2021",
+            "endDate": "2021-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2021"],
+            "revenue": 9500, "ebit": 1400, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 850,
+            "cash": 950, "inventory": 800, "currentAssets": 3300, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 5500,
+            "operatingCashFlow": 1550, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2022",
+            "endDate": "2022-11-30",
+            "months": 11,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2022"],
+            "revenue": 9800, "ebit": 1450, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 900,
+            "cash": 1000, "inventory": 800, "currentAssets": 3400, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6000,
+            "operatingCashFlow": 1600, "debtServiceDue": 700
+          }
+        ],
+        "liabilities": [
+          { "id": "L-1", "kind": "term_loan", "annualDebtService": 700, "evidenceIds": ["EV-LIAB-1"] }
+        ],
+        "income": [
+          { "id": "INC-1", "annualAmount": 2500, "recurring": true, "evidenceIds": ["EV-INC-1"] }
+        ],
+        "evidence": [
+          { "id": "EV-2020", "kind": "financial_statement", "source": "auditor", "receivedAt": "2021-04-01" },
+          { "id": "EV-2021", "kind": "financial_statement", "source": "auditor", "receivedAt": "2022-04-01" },
+          { "id": "EV-2022", "kind": "financial_statement", "source": "auditor", "receivedAt": "2023-04-01" },
+          { "id": "EV-LIAB-1", "kind": "debt_schedule", "source": "lender", "receivedAt": "2023-04-05" },
+          { "id": "EV-INC-1", "kind": "income_verification", "source": "cfo", "receivedAt": "2023-04-05" }
+        ]
+      },
+      "expect": {
+        "status": "incomplete",
+        "blockingGaps": 1,
+        "mustIncludeGapCodes": ["stale_financials"],
+        "warningCodes": ["period_length"]
+      }
+    },
+    {
+      "name": "management_accounts",
+      "description": "Latest period is management-prepared, emitting unaudited_statement warning and unaudited_statements watch risk.",
+      "asOf": "2024-06-30",
+      "file": {
+        "schemaVersion": "credit-file-v1",
+        "fileId": "CF-0065-008",
+        "subjectRef": "SUBJ-0065-H",
+        "currency": "USD",
+        "periods": [
+          {
+            "period": "FY2021",
+            "endDate": "2021-12-31",
+            "months": 12,
+            "basis": "audited",
+            "revision": 1,
+            "evidenceIds": ["EV-2021"],
+            "revenue": 10000, "ebit": 1500, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 900,
+            "cash": 900, "inventory": 800, "currentAssets": 3200, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6000,
+            "operatingCashFlow": 1600, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2022",
+            "endDate": "2022-12-31",
+            "months": 12,
+            "basis": "reviewed",
+            "revision": 1,
+            "evidenceIds": ["EV-2022"],
+            "revenue": 10500, "ebit": 1550, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 950,
+            "cash": 950, "inventory": 800, "currentAssets": 3300, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6200,
+            "operatingCashFlow": 1650, "debtServiceDue": 700
+          },
+          {
+            "period": "FY2023",
+            "endDate": "2023-12-31",
+            "months": 12,
+            "basis": "management",
+            "revision": 1,
+            "evidenceIds": ["EV-2023"],
+            "revenue": 11000, "ebit": 1600, "depreciationAmortization": 300, "interestExpense": 200, "netIncome": 1000,
+            "cash": 1000, "inventory": 800, "currentAssets": 3400, "currentLiabilities": 1600,
+            "shortTermDebt": 400, "longTermDebt": 1600, "totalLiabilities": 4000, "equity": 6500,
+            "operatingCashFlow": 1700, "debtServiceDue": 700
+          }
+        ],
+        "liabilities": [
+          { "id": "L-1", "kind": "term_loan", "annualDebtService": 700, "evidenceIds": ["EV-LIAB-1"] }
+        ],
+        "income": [
+          { "id": "INC-1", "annualAmount": 2500, "recurring": true, "evidenceIds": ["EV-INC-1"] }
+        ],
+        "evidence": [
+          { "id": "EV-2021", "kind": "financial_statement", "source": "auditor", "receivedAt": "2022-04-01" },
+          { "id": "EV-2022", "kind": "financial_statement", "source": "external_cpa", "receivedAt": "2023-04-01" },
+          { "id": "EV-2023", "kind": "financial_statement", "source": "applicant_cfo", "receivedAt": "2024-04-01" },
+          { "id": "EV-LIAB-1", "kind": "debt_schedule", "source": "lender", "receivedAt": "2024-04-05" },
+          { "id": "EV-INC-1", "kind": "income_verification", "source": "cfo", "receivedAt": "2024-04-05" }
+        ]
+      },
+      "expect": {
+        "status": "ready_for_review",
+        "blockingGaps": 0,
+        "mustIncludeRiskCodes": ["unaudited_statements"],
+        "warningCodes": ["unaudited_statement"]
+      }
+    }
+  ]
+}
