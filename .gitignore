@@ -1,0 +1,13 @@
+# Go build artifacts
+/credit-risk-analysis
+/bin/
+*.exe
+*.test
+*.out
+coverage.*
+# Local environment and agent state
+.env
+.env.*
+.atl/
+# Local run output
+/out/
